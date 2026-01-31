@@ -1,0 +1,183 @@
+/* Pricing Page Styles */
+.pricing-page {
+    min-height: 100vh;
+}
+
+.pricing-hero {
+    padding: 140px var(--spacing-lg) var(--spacing-3xl);
+    text-align: center;
+}
+
+.pricing-title {
+    font-size: var(--text-4xl);
+    margin-bottom: var(--spacing-md);
+}
+
+.pricing-subtitle {
+    font-size: var(--text-lg);
+    color: var(--text-secondary);
+}
+
+/* Plans Section */
+.pricing-plans {
+    padding: var(--spacing-3xl) var(--spacing-lg);
+}
+
+.plans-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-xl);
+}
+
+.pricing-card {
+    padding: var(--spacing-xl);
+    text-align: center;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.pricing-card.popular {
+    transform: scale(1.05);
+}
+
+.popular-badge {
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--gold);
+    color: var(--black);
+    font-size: var(--text-xs);
+    font-weight: 600;
+    padding: 4px 16px;
+    border-radius: var(--radius-full);
+}
+
+.plan-icon {
+    width: 56px;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto var(--spacing-md);
+    background: linear-gradient(135deg, var(--gold) 0%, var(--antique-gold) 100%);
+    border-radius: 50%;
+    color: var(--black);
+}
+
+.plan-name {
+    font-size: var(--text-xl);
+    font-weight: 600;
+    margin-bottom: var(--spacing-xs);
+}
+
+.plan-description {
+    font-size: var(--text-sm);
+    color: var(--text-muted);
+    margin-bottom: var(--spacing-lg);
+}
+
+.plan-price {
+    margin-bottom: var(--spacing-lg);
+}
+
+.price-value {
+    font-family: var(--font-heading);
+    font-size: var(--text-4xl);
+    font-weight: 700;
+}
+
+.price-period {
+    font-size: var(--text-sm);
+    color: var(--text-muted);
+}
+
+.plan-features {
+    list-style: none;
+    text-align: left;
+    margin-bottom: var(--spacing-xl);
+    flex: 1;
+}
+
+.plan-features li {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    padding: var(--spacing-sm) 0;
+    font-size: var(--text-sm);
+    color: var(--text-secondary);
+}
+
+.plan-features li svg {
+    color: var(--gold);
+    flex-shrink: 0;
+}
+
+.plan-cta {
+    width: 100%;
+}
+
+/* FAQ Section */
+.pricing-faq {
+    padding: var(--spacing-3xl) var(--spacing-lg);
+    background: rgba(10, 10, 10, 0.5);
+}
+
+.faq-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.faq-title {
+    font-size: var(--text-2xl);
+    text-align: center;
+    margin-bottom: var(--spacing-2xl);
+}
+
+.faq-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-xl);
+}
+
+.faq-item {
+    padding: var(--spacing-lg);
+    background: var(--charcoal);
+    border-radius: var(--radius-lg);
+}
+
+.faq-item h4 {
+    margin-bottom: var(--spacing-sm);
+}
+
+.faq-item p {
+    font-size: var(--text-sm);
+    color: var(--text-muted);
+    line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .plans-container {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+    }
+
+    .pricing-card.popular {
+        transform: none;
+    }
+
+    .faq-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .pricing-title {
+        font-size: var(--text-3xl);
+    }
+}

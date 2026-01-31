@@ -1,0 +1,4 @@
+/* Import Dashboard styles for shared layout */
+@import './Dashboard.css';
+
+/* Any DashboardLayout-specific overrides can go here */

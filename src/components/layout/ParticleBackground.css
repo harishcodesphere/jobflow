@@ -1,0 +1,13 @@
+.particle-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    background: linear-gradient(135deg,
+            var(--black) 0%,
+            var(--rich-black) 50%,
+            var(--charcoal) 100%);
+    pointer-events: none;
+}
